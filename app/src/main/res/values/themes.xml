@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.RecPhone" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">#0B0D0C</item>
+        <item name="android:windowBackground">#0B0D0C</item>
+    </style>
+</resources>
